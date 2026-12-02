@@ -7,11 +7,6 @@ import (
 	"strings"
 )
 
-// Part 2: rearrange the program so that at every step the robot takes the
-// instruction with the maximum current distance. Distances 1..6 are all
-// distinct for the six colors from any position, so greedy is deterministic:
-//   dist(c, pos) = ((idx[c] - pos - 1) mod 6) + 1
-// We only need the letter counts, not the original order.
 func main() {
 	program := ""
 	scanner := bufio.NewScanner(os.Stdin)
